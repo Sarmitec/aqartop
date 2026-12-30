@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="اكتشف عقارات مميزة للبيع والإيجار في القنجرة وكرسانا وجناتا مع عقار توب.">
+  <title>عقار توب | عقارات مختارة في منطقتك</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./aqartop-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./aqartop-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="application-name" content="AqarTop">
+  <meta name="apple-mobile-web-app-title" content="AqarTop">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="api-config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="عقار توب، الصفحة الرئيسية">
+      <span class="brand-image-frame"><img src="./aqartop-192.png" alt=""></span>
+      <span class="brand-copy"><strong>عقار توب</strong><small>AQAR<span>TOP</span></small></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="#properties">العقارات</a>
+      <a href="#about">عن عقار توب</a>
+    </nav>
+    <a class="header-contact" id="header-contact" href="#" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.8 7l-4.2 1.1 1.1-4.1A8 8 0 1 1 20 11.6Z"/><path d="M9 8.5c.3-.6.6-.6.9-.6h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.5.7c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 2 .3.2.5.2.7 0l.8-.9c.2-.2.4-.2.7-.1l1.6.8c.3.1.4.3.4.5 0 .6-.3 1.3-.8 1.7-.5.4-1.2.6-2 .4-1.1-.3-2.5-.9-4-2.3-1.3-1.2-2.2-2.7-2.5-3.8-.2-.7 0-1.4.4-1.8Z"/></svg>
+      <span>تواصل مع المكتب</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> وجهتك العقارية في ريف اللاذقية</p>
+        <h1>بيتك القادم،<br><em>يبدأ من هنا.</em></h1>
+        <p class="hero-copy">خيارات عقارية منتقاة بعناية في القنجرة وكرسانا وجناتا. نقرّب لك المكان الذي يشبهك.</p>
+        <a class="hero-link" href="#properties">اكتشف العقارات <span aria-hidden="true">←</span></a>
+      </div>
+      <div class="hero-note"><span class="hero-note-line"></span><span>المكان المناسب<br>يصنع كل الفرق</span></div>
+      <div class="hero-index" aria-hidden="true">01 <span>/</span> 03</div>
+      <form class="filter-panel" id="filter-form" aria-label="ابحث عن عقار">
+        <label class="filter-field">
+          <span class="filter-label">المنطقة</span>
+          <select name="area">
+            <option value="">كل المناطق</option>
+            <option value="القنجرة">القنجرة</option>
+            <option value="كرسانا">كرسانا</option>
+            <option value="جناتا">جناتا</option>
+          </select>
+        </label>
+        <label class="filter-field">
+          <span class="filter-label">نوع العرض</span>
+          <select name="listing_type">
+            <option value="">بيع أو إيجار</option>
+            <option value="بيع">للبيع</option>
+            <option value="إيجار">للإيجار</option>
+          </select>
+        </label>
+        <label class="filter-field">
+          <span class="filter-label">السعر الأقصى</span>
+          <input name="max_price" type="number" min="0" inputmode="numeric" placeholder="بدون حد">
+        </label>
+        <label class="filter-field">
+          <span class="filter-label">نوع الطابو</span>
+          <select name="deed_type">
+            <option value="">كل الأنواع</option>
+            <option value="طابو أخضر">طابو أخضر</option>
+            <option value="حكم محكمة">حكم محكمة</option>
+            <option value="كاتب عدل">كاتب عدل</option>
+            <option value="غير ذلك">غير ذلك</option>
+          </select>
+        </label>
+        <button class="search-button" type="submit" aria-label="ابحث عن عقار">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+          <span>ابحث الآن</span>
+        </button>
+      </form>
+    </section>
+
+    <section class="property-section" id="properties">
+      <div class="section-topline"><span>اكتشف مساحتك</span><i></i><span>01 — 03</span></div>
+      <div class="section-heading">
+        <div><p class="eyebrow eyebrow-dark">عقارات مختارة بعناية</p><h2>فرصتك <span>تنتظرك.</span></h2></div>
+        <p class="section-intro">منزل هادئ، أرض تستثمر بها، أو مساحة تبدأ منها فصلاً جديداً. خياراتنا قريبة منك.</p>
+      </div>
+      <div class="results-toolbar">
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+        <button class="clear-filters" id="clear-filters" type="button">إعادة ضبط البحث <span aria-hidden="true">↺</span></button>
+      </div>
+      <div class="notice notice-error" id="properties-error" role="alert" hidden></div>
+      <div class="property-grid" id="property-list" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>لا توجد عقارات تطابق خيارات البحث. جرّب تعديل الفلاتر.</p>
+    </section>
+
+    <section class="local-note" id="about">
+      <div class="local-note-logo"><img src="./aqartop-192.png" alt="شعار عقار توب"></div>
+      <div class="local-note-copy"><p class="eyebrow">منطقتنا. خبرتنا.</p><h2>عقار توب أقرب<br>إلى تفاصيل منطقتك.</h2></div>
+      <p class="local-note-text">نركّز على القنجرة وكرسانا وجناتا، لنعرف المكان كما يعرفه أهله. تواصل مع مكتبنا، ودعنا نساعدك في الخطوة القادمة.</p>
+      <a class="local-note-link" id="office-contact" href="#" target="_blank" rel="noopener noreferrer">تحدّث مع فريقنا <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-image-frame"><img src="./aqartop-192.png" alt=""></span><span class="brand-copy"><strong>عقار توب</strong><small>AQAR<span>TOP</span></small></span></a>
+    <p>© <span id="current-year"></span> عقار توب. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <dialog class="property-modal" id="property-modal" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" type="button" aria-label="إغلاق التفاصيل">×</button>
+    <div class="modal-layout">
+      <div class="modal-gallery">
+        <div class="modal-media" id="modal-media"></div>
+        <div class="gallery-controls" id="gallery-controls" hidden>
+          <button type="button" id="gallery-prev" aria-label="الصورة السابقة">→</button>
+          <span id="gallery-count"></span>
+          <button type="button" id="gallery-next" aria-label="الصورة التالية">←</button>
+        </div>
+        <div class="modal-thumbnails" id="modal-thumbnails" aria-label="صور العقار"></div>
+      </div>
+      <div class="modal-content">
+        <p class="eyebrow eyebrow-dark" id="modal-area"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-price" id="modal-price"></p>
+        <p class="modal-description" id="modal-description"></p>
+        <div class="modal-specs" id="modal-specs"></div>
+        <p class="modal-reference" id="modal-reference"></p>
+        <a class="button button-gold modal-whatsapp" id="modal-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.8 7l-4.2 1.1 1.1-4.1A8 8 0 1 1 20 11.6Z"/><path d="M9 8.5c.3-.6.6-.6.9-.6h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.5.7c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 2 .3.2.5.2.7 0l.8-.9c.2-.2.4-.2.7-.1l1.6.8c.3.1.4.3.4.5 0 .6-.3 1.3-.8 1.7-.5.4-1.2.6-2 .4-1.1-.3-2.5-.9-4-2.3-1.3-1.2-2.2-2.7-2.5-3.8-.2-.7 0-1.4.4-1.8Z"/></svg>
+          <span>استفسر عن العقار</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "id": "./index.html",
+  "name": "AqarTop",
+  "short_name": "AqarTop",
+  "description": "عقارات مختارة للبيع والإيجار في القنجرة وكرسانا وجناتا.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "./aqartop-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./aqartop-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>إدارة العقارات | عقار توب</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./aqartop-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./aqartop-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="api-config.js"></script>
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-image-frame"><img src="./aqartop-192.png" alt=""></span><span><strong>عقار توب</strong><small>إدارة المكتب</small></span></a>
+    <a class="header-link" href="index.html">العودة للموقع <span aria-hidden="true">←</span></a>
+  </header>
+  <main class="admin-main">
+    <section class="admin-login-panel" id="login-panel">
+      <p class="eyebrow">منطقة المدير فقط</p>
+      <h1>تسجيل الدخول</h1>
+      <p>سجّل الدخول بحساب الإدارة المعتمد للوصول إلى لوحة العقارات.</p>
+      <form id="login-form" class="admin-form login-form">
+        <label>البريد الإلكتروني<input type="email" name="email" autocomplete="username" required></label>
+        <label>كلمة المرور<input type="password" name="password" autocomplete="current-password" required></label>
+        <button class="button button-gold" type="submit">دخول آمن</button>
+      </form>
+      <p class="form-message" id="login-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="admin-dashboard" id="dashboard" hidden>
+      <div class="section-heading admin-heading">
+        <div><p class="eyebrow">لوحة التحكم</p><h1>إدارة العقارات</h1></div>
+        <button class="button button-outline" id="logout-button" type="button">تسجيل الخروج</button>
+      </div>
+      <div class="notice notice-error" id="admin-error" role="alert" hidden></div>
+      <div class="notice notice-success" id="admin-success" role="status" hidden></div>
+
+      <details class="admin-add-panel">
+        <summary>＋ إضافة عقار جديد</summary>
+        <form id="property-form" class="admin-form property-form">
+          <h2>المعلومات العامة</h2>
+          <label>عنوان العقار<input name="title" maxlength="160" required></label>
+          <label>المنطقة<select name="area" required><option value="">اختر المنطقة</option><option>القنجرة</option><option>كرسانا</option><option>جناتا</option></select></label>
+          <label>نوع العرض<select name="listing_type" required><option value="">اختر</option><option>بيع</option><option>إيجار</option></select></label>
+          <label>السعر<input name="price" type="number" min="1" step="1" required></label>
+          <label>العملة<input name="currency" value="ل.س" maxlength="12" required></label>
+          <label>المساحة (م²)<input name="area_m2" type="number" min="1" step="0.01" required></label>
+          <label>الطابق (اختياري)<input name="floor_number" type="number" min="-5" max="200" step="1" placeholder="غير محدد"></label>
+          <label>نوع الطابو<select name="deed_type" required><option value="">اختر</option><option>طابو أخضر</option><option>حكم محكمة</option><option>كاتب عدل</option><option>غير ذلك</option></select></label>
+          <label class="form-wide">الوصف<textarea name="description" rows="4" maxlength="4000"></textarea></label>
+          <label class="form-wide">روابط صور العقار (رابط HTTPS واحد في كل سطر)<textarea name="image_urls" id="image-urls" rows="5" placeholder="https://example.com/property-image.jpg"></textarea></label>
+          <div class="image-link-preview form-wide" id="image-preview" aria-live="polite"></div>
+          <label class="form-wide">رابط الفيديو (اختياري، YouTube أو رابط مباشر)<input name="video_url" type="url" placeholder="https://..."></label>
+          <h2 class="form-wide">معلومات المالك السرية — لا تظهر للزوار</h2>
+          <label>اسم المالك<input name="owner_name" maxlength="160" required></label>
+          <label>رقم المالك<input name="owner_phone" type="tel" maxlength="32" required></label>
+          <label class="form-wide">الموقع الدقيق<input name="exact_location" maxlength="500" required></label>
+          <label>نسبة العمولة (%)<input name="commission_percent" type="number" min="0" max="100" step="0.01" required></label>
+          <button class="button button-gold form-wide" type="submit">حفظ العقار</button>
+        </form>
+      </details>
+
+      <section class="admin-list-section">
+        <div class="section-heading"><div><p class="eyebrow">كل الحالات</p><h2>سجل العقارات</h2></div><button class="text-button" id="refresh-button" type="button">تحديث القائمة</button></div>
+        <div class="admin-property-list" id="admin-property-list"></div>
+        <p class="empty-state" id="admin-empty" hidden>لا توجد عقارات مسجلة بعد.</p>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer"><p>عقار توب · إدارة المكتب</p><a class="footer-admin" href="index.html">الصفحة العامة</a></footer>
+</body>
+</html>
